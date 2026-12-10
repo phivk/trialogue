@@ -1,0 +1,23 @@
+{
+  "root": true,
+  "env": {
+    "browser": true,
+    "commonjs": true,
+    "es6": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2015
+  },
+  "extends": "eslint:recommended",
+  "globals": {
+    "story": "readonly",
+    "passage": "readonly",
+    "Passage": "readonly"
+  },
+  "rules": {
+    "no-unused-vars": "warn",
+    "no-extra-semi": "warn",
+    "no-useless-escape": "warn",
+    "no-mixed-spaces-and-tabs": "warn"
+  }
+}
